@@ -1,19 +1,23 @@
-/* Styles for the footer */
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Keep the footer in normal flow; don't use position: fixed or absolute */
 .footer {
   background-color: #e5ded4;
   color: #282f3f;
   text-align: center;
   padding: 20px;
-}
-
-/* Styles for the footer links */
-.footer a {
-  color: #1a3661;
-  text-decoration: none;
-  margin: 0 10px;
-}
-
-/* Styles for the footer links on hover */
-.footer a:hover {
-  text-decoration: underline;
 }
